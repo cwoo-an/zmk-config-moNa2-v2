@@ -11,38 +11,38 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LEFT ALT}
-  - {t: S, h: LEFT CONTROL}
-  - {t: D, h: LEFT SHIFT}
-  - {t: F, h: LEFT GUI}
+  - A
+  - S
+  - D
+  - F
   - G
   - F10
   - H
-  - {t: J, h: RIGHT GUI}
-  - {t: K, h: RIGHT SHIFT}
-  - {t: L, h: RIGHT CONTROL}
+  - J
+  - K
+  - L
   - {t: '-', h: scrl}
   - Z
   - X
   - C
   - V
   - B
-  - ''''
-  - ;
+  - '&mg_set_0'
+  - {t: ;, h: num-sysmbol}
   - N
   - M
   - ','
   - .
-  - {t: /, h: '&mg_set_0'}
-  - '&mg_set_0'
-  - '&mg_set_1'
-  - '&mg_set_2'
-  - {t: ESCAPE, h: mouse}
+  - {t: /, h: BLE}
+  - LEFT CONTROL
+  - LEFT ALT
+  - LEFT GUI
+  - {t: ESCAPE, h: LEFT SHIFT}
   - {t: SPACE, h: num-sysmbol}
-  - {t: TAB, h: scrl}
+  - {t: CAPSLOCK, h: Fn}
   - ENTER
   - BACKSPACE
-  - RIGHT SHIFT
+  - {t: CAPSLOCK, h: RIGHT SHIFT}
   num-sysmbol:
   - '1'
   - '2'
@@ -54,76 +54,76 @@ layers:
   - '#'
   - $
   - '%'
-  - {t: '6', h: LEFT ALT}
-  - {t: '7', h: LEFT CONTROL}
-  - {t: '8', h: LEFT SHIFT}
-  - {t: '9', h: LEFT GUI}
+  - '6'
+  - '7'
+  - '8'
+  - '9'
   - '0'
   - F10
   - LEFT ARROW
-  - {t: DOWN ARROW, h: RIGHT GUI}
-  - {t: UP ARROW, h: RIGHT SHIFT}
+  - DOWN ARROW
+  - UP ARROW
   - RIGHT ARROW
-  - {t: \, h: scrl}
+  - \
   - /
   - '*'
   - '-'
   - +
   - .
   - '='
-  - DELETE
+  - {t: '''', type: held}
   - ^
   - '&'
   - '*'
   - '`'
+  - '?'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: CAPSLOCK, h: BLE}
   mouse:
-  - {t: Brows, h: toggle}
-  - '!'
-  - '@'
-  - '#'
-  - $
-  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Ctl+TAB
   - '&mkp MB4'
   - Gui+R
   - '&mkp MB5'
   - Sft+Gui+H
-  - {t: LEFT ALT, h: sticky}
-  - LEFT CONTROL
-  - LEFT SHIFT
-  - LEFT GUI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - CAPSLOCK
-  - ''
+  - Ctl+Sft+TAB
   - '&mkp MB1'
   - '&mkp MB3'
   - '&mkp MB2'
   - scrl
   - {t: ▽, type: trans}
-  - Sft+Gui+S
-  - Ctl+Sft+Gui+S
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - DELETE
   - ''
   - ''
-  - ''
-  - ''
-  - ''
+  - '&mg_set_2'
+  - '&mg_set_1'
+  - '&mg_set_0'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -139,24 +139,24 @@ layers:
   - '&mkp MB4'
   - ''
   - '&mkp MB5'
-  - '*'
-  - LEFT ALT
-  - LEFT CONTROL
-  - LEFT SHIFT
-  - LEFT GUI
-  - {t: ▽, type: trans}
+  - ''
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
   - {t: ▽, type: trans}
   - ''
   - '&mkp MB1'
   - '&mkp MB3'
   - '&mkp MB2'
   - {type: held}
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
+  - F11
   - F12
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - ''
   - ''
   - ''
@@ -172,49 +172,49 @@ layers:
   - LANG2
   - LANG1
   - RIGHT SHIFT
-  Brows:
-  - {t: default, h: toggle}
-  - Sft+Gui+H
-  - Gui+R
-  - Ctl+Y
-  - Ctl+V
-  - ^
-  - '&'
-  - '&mkp MB3'
-  - (
-  - )
-  - TAB
-  - LEFT ARROW
-  - '&screenshot'
-  - RIGHT ARROW
-  - '*'
-  - _
-  - '!'
-  - '&mkp MB1'
-  - SCRL_W
-  - '&mkp MB2'
-  - '&henkan'
-  - {t: KP 0, h: LEFT SHIFT}
-  - Ctl+Y
-  - DOWN ARROW
-  - END
-  - HOME
-  - '='
+  Fn:
+  - Alt+1
+  - Alt+2
+  - Alt+3
+  - Alt+4
+  - Alt+5
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - Sft+Gui+S
+  - Sft+Gui+4
   - {t: ▽, type: trans}
-  - '['
-  - ']'
-  - '{'
-  - '}'
-  - Ctl+SPACE
-  - LCTRL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ENTER
-  - BACKSPACE
-  - '|'
+  - {t: ▽, type: trans}
+  - DELETE
+  - F11
+  - F12
+  - F13
+  - F14
+  - F15
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - LANG2
+  - LANG1
+  - {t: ▽, type: trans}
   MOUSE&SYMBOL:
   - '!'
   - '@'
@@ -277,7 +277,7 @@ layers:
   - OUT TOG
   - {t: ▽, type: trans}
   - '&mkp MB1'
-  - {type: held}
+  - {t: ▽, type: trans}
   - '&mkp MB2'
   - {t: ▽, type: trans}
   - LEFT SHIFT
@@ -474,20 +474,20 @@ layers:
   - '&bootloader'
   - BT CLR ALL
   BLE:
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - '&BT0'
-  - '&BT1'
+  - BT CLR
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
-  - {t: BT, h: '4'}
-  - F6
-  - F7
-  - F8
-  - F9
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - OUT TOG
   - {t: ▽, type: trans}
@@ -496,17 +496,12 @@ layers:
   - {t: ▽, type: trans}
   - '&studio_unlock'
   - {t: ▽, type: trans}
-  - '1'
-  - '2'
-  - '3'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR ALL
   - '&bootloader'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - BT CLR
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -515,4 +510,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: BT CLR ALL, type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
