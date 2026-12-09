@@ -87,22 +87,22 @@
         input_lpar {
             slot = <0>;
             display-name = "input_(";
-            key-positions = <3 4>;
+            key-positions = <1 2 36>;
             bindings = <&kp LEFT_PARENTHESIS>;
         };
 
         input_rpar {
             slot = <1>;
             display-name = "input_)";
-            key-positions = <5 6>;
+            key-positions = <2 3 36>;
             bindings = <&kp RIGHT_PARENTHESIS>;
         };
 
-        input_lbkt {
+        input_tab {
             slot = <2>;
-            display-name = "input_[";
+            display-name = "input_tab";
             key-positions = <13 14>;
-            bindings = <&kp LEFT_BRACKET>;
+            bindings = <&kp TAB>;
         };
 
         input_rbkt {
@@ -321,9 +321,9 @@
             display-name = "default";
             bindings = <
 &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P
-&mt LEFT_ALT A  &hrm_ctrl_l LEFT_CONTROL S  &mt LEFT_SHIFT D  &mt LEFT_GUI F  &kp G  &kp F10  &kp H  &mt RIGHT_GUI J  &mt RIGHT_SHIFT K  &hrm_ctrl_r RIGHT_CONTROL L  &lt 3 MINUS
-&kp Z  &kp X  &kp C  &kp V  &kp B  &kp SINGLE_QUOTE  &kp SEMICOLON  &kp N  &kp M  &kp COMMA  &kp DOT  &ht_slash_gesture 0 SLASH
-&mg_set_0  &mg_set_1  &mg_set_2  &lt 2 ESCAPE  &lt 1 SPACE  &lt 3 TAB  &kp ENTER  &kp BACKSPACE  &kp RIGHT_SHIFT
+&kp A  &kp S  &kp D  &kp F  &kp G  &kp F10  &kp H  &kp J  &kp K  &kp L  &lt 3 MINUS
+&kp Z  &kp X  &kp C  &kp V  &kp B  &mg_set_0  &lt 1 SEMICOLON  &kp N  &kp M  &kp COMMA  &kp DOT  &lt 11 SLASH
+&kp LEFT_CONTROL  &kp LEFT_ALT  &kp LEFT_GUI  &mt LEFT_SHIFT ESCAPE  &lt 1 SPACE  &lt 4 CAPSLOCK  &kp ENTER  &kp BACKSPACE  &mt RIGHT_SHIFT CAPSLOCK
             >;
 
             // エンコーダー：時計回りで左矢印、反時計回りで右矢印（実機の向きに合わせて入れ替え済み）
@@ -334,8 +334,8 @@
             display-name = "num-sysmbol";
             bindings = <
 &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT
-&mt LEFT_ALT NUMBER_6  &mt LEFT_CONTROL NUMBER_7  &mt LEFT_SHIFT NUMBER_8  &mt LEFT_GUI NUMBER_9  &kp NUMBER_0  &kp F10  &kp LEFT_ARROW  &mt RIGHT_GUI DOWN_ARROW  &mt RIGHT_SHIFT UP_ARROW  &kp RIGHT_ARROW  &lt 3 BACKSLASH
-&kp SLASH  &kp ASTERISK  &kp MINUS  &kp PLUS  &kp DOT  &kp EQUAL  &kp DELETE  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp GRAVE  &trans
+&kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp F10  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &kp BACKSLASH
+&kp SLASH  &kp ASTERISK  &kp MINUS  &kp PLUS  &kp DOT  &kp EQUAL  &kp SINGLE_QUOTE  &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp GRAVE  &kp QUESTION
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &lt 11 CAPSLOCK
             >;
 
@@ -345,9 +345,9 @@
         num_win {
             display-name = "mouse";
             bindings = <
-&to 4  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &none  &mkp MB4  &kp LG(R)  &mkp MB5  &kp LS(LG(H))
-&sk LEFT_ALT  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp LEFT_GUI  &trans  &kp CAPSLOCK  &none  &mkp MB1  &mkp MB3  &mkp MB2  &mo 3
-&trans  &kp LS(LG(S))  &kp LC(LS(LG(S)))  &trans  &trans  &trans  &kp DELETE  &none  &none  &none  &none  &none
+&trans  &trans  &trans  &trans  &trans  &kp LC(TAB)  &mkp MB4  &kp LG(R)  &mkp MB5  &kp LS(LG(H))
+&trans  &trans  &trans  &trans  &trans  &kp CAPSLOCK  &kp LC(LS(TAB))  &mkp MB1  &mkp MB3  &mkp MB2  &mo 3
+&trans  &trans  &trans  &trans  &trans  &trans  &kp DELETE  &none  &none  &mg_set_2  &mg_set_1  &mg_set_0
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp RIGHT_SHIFT
             >;
 
@@ -357,9 +357,9 @@
         num_mac {
             display-name = "scrl";
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &none  &mkp MB4  &none  &mkp MB5  &kp ASTERISK
-&kp LEFT_ALT  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp LEFT_GUI  &trans  &trans  &none  &mkp MB1  &mkp MB3  &mkp MB2  &none
-&kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F12  &none  &none  &none  &none  &none  &none
+&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &none  &mkp MB4  &none  &mkp MB5  &none
+&kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &trans  &none  &mkp MB1  &mkp MB3  &mkp MB2  &none
+&kp F11  &kp F12  &trans  &trans  &trans  &trans  &none  &none  &none  &none  &none  &none
 &trans  &trans  &trans  &trans  &trans  &trans  &kp LANG2  &kp LANG1  &kp RIGHT_SHIFT
             >;
 
@@ -367,12 +367,12 @@
         };
 
         mouse_win {
-            display-name = "Brows";
+            display-name = "Fn";
             bindings = <
-&to 0  &kp LS(LG(H))  &kp LG(R)  &kp LC(Y)  &kp LC(V)  &kp CARET  &kp AMPERSAND  &mkp MB3  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&kp TAB  &kp LEFT_ARROW  &screenshot  &kp RIGHT_ARROW  &kp ASTERISK  &kp UNDERSCORE  &kp EXCLAMATION  &mkp MB1  &mo 6  &mkp MB2  &henkan
-&mt LEFT_SHIFT KP_NUMBER_0  &kp LC(Y)  &kp DOWN_ARROW  &kp END  &kp HOME  &kp EQUAL  &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp LC(SPACE)
-&kp LCTRL  &trans  &trans  &trans  &trans  &trans  &kp ENTER  &kp BACKSPACE  &kp PIPE
+&kp LA(NUMBER_1)  &kp LA(NUMBER_2)  &kp LA(NUMBER_3)  &kp LA(NUMBER_4)  &kp LA(NUMBER_5)  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5
+&kp LS(LG(S))  &kp LS(LG(NUMBER_4))  &trans  &trans  &trans  &trans  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10
+&trans  &trans  &trans  &trans  &trans  &trans  &kp DELETE  &kp F11  &kp F12  &kp F13  &kp F14  &kp F15
+&trans  &trans  &trans  &trans  &trans  &trans  &kp LANG2  &kp LANG1  &trans
             >;
 
             sensor-bindings = <&rsr_default>;
@@ -456,10 +456,10 @@
         ble_mac {
             display-name = "BLE";
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &BT0  &BT1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&kp F6  &kp F7  &kp F8  &kp F9  &trans  &out OUT_TOG  &trans  &trans  &trans  &trans  &studio_unlock
-&trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans  &bootloader  &trans  &trans  &trans  &trans  &bt BT_CLR
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &bt BT_CLR_ALL
+&bt BT_CLR  &trans  &trans  &trans  &trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &none
+&trans  &trans  &trans  &trans  &trans  &out OUT_TOG  &trans  &trans  &trans  &trans  &studio_unlock
+&trans  &trans  &trans  &trans  &trans  &bt BT_CLR_ALL  &bootloader  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             // エンコーダー設定が無いとレイヤー0（矢印）に落ちるので縦スクロールを明示
